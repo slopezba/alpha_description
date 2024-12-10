@@ -1,6 +1,6 @@
 controller_manager:
   ros__parameters:
-    update_rate: 225 # Hz
+    update_rate: 50 # Hz
 
     forward_velocity_controller:
       type: forward_command_controller/ForwardCommandController
@@ -77,7 +77,7 @@ joint_trajectory_controller:
       - bluerov/alpha_axis_d
       - bluerov/alpha_axis_e
     command_interfaces:
-      - position
+      - velocity
     state_interfaces:
       - position
       - velocity
