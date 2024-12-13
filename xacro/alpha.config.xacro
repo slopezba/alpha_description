@@ -4,7 +4,7 @@
   <!-- Arguments -->
   <xacro:arg name="use_fake_hardware" default="true" />
   <xacro:arg name="serial_port" default="" />
-  <xacro:arg name="state_update_frequency" default="250" />
+  <xacro:arg name="state_update_frequency" default="50" />
   <xacro:arg name="controllers_file" default="alpha_controllers.yaml" />
   <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
   <xacro:arg name="namespace" default="" />
